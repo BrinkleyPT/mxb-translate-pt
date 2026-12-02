@@ -551,7 +551,7 @@ High
 cc_veryhigh
 Very High
 cc_default
-Default
+Padrão
 cc_overall
 Geral
 cc_waiting
@@ -561,13 +561,13 @@ Pré-Qualificativa
 cc_qualify
 Qualificativa
 cc_warmup
-Warmup
+Aquecimento
 cc_race1
 Corrida1
 cc_race2
 Corrida2
 CC_wrongcategory
-Wrong Category
+Categoria Errada
 CC_racestarted
 A Corrida Já Começou
 CC_pitlanefull
@@ -725,9 +725,9 @@ Embraiagem Automática
 autotyreschange
 Alteração Automática de Pneus
 limitedtyresets
-Limited Tyre Sets
+Conjunto de Pneus Limitado
 tyre_sets
-Tyre Sets:
+Conjunto de Pneus:
 mapping_garage
 Mapping:
 engine_garage
@@ -1151,7 +1151,7 @@ Corridas
 practice_max_runs
 Practice Max Runs:
 straight_rhythm_testing_title
-Straight Rhythm Testing
+Treino Straight Rhythm
 CC_LaneCrossing
 Transposição de Linha
 vs
@@ -1347,9 +1347,9 @@ Distância
 cc_crashspeed
 Velocidade de Queda
 ui_back
-UI Back
+UI Recuar
 ui_hide
-UI Hide / Show
+UI Mostrar / Ocultar
 ui_enter
 UI Enter
 kick
@@ -1391,4 +1391,4 @@ Missing Class
 class
 Classe:
 overjump_crash
-Queda em Saltos Extremos
+Queda de Salto Extremo
