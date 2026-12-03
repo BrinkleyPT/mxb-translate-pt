@@ -3,11 +3,11 @@ Treino
 Single_race
 Corrida
 Exit
-Fechar
+Sair
 Back
-Recuar
+Voltar
 settings
-Configurações
+Opções
 gfx_tab
 Gráficos
 input_tab
@@ -55,7 +55,7 @@ Subir Mudança
 Shiftdown
 Descer Mudança
 Calibration
-Calibragem
+Calibrar
 us_units
 EUA
 metric_units
@@ -95,7 +95,7 @@ Resultados
 cc_fullscreen
 Ecrã inteiro
 cc_borderless
-Borderless
+Sem bordas
 cc_windowed
 Janela
 close
@@ -133,9 +133,9 @@ Nome:
 passwordtext
 Password:
 brakehelp
-Assistência à Travagem
+Apoio de Travagem
 tractionhelp
-Assistência à Tração
+Apoio de Tração
 autoshift
 Mudanças Automáticas
 ffstrength
@@ -193,11 +193,11 @@ Olhar com Rato
 resolution
 Resolução:
 fov
-Campo de Visão:
+Campo de Visão (FOV):
 dynamicshadows
 Sombras Dinâmicas
 reflections
-Reflexões
+Reflexos
 shaders
 Shaders
 corneranticipation
@@ -231,7 +231,7 @@ Olhar para Trás
 bpp
 Bits:
 models_detail
-Detalhe dos Modelos:
+Detalhe / Modelos:
 controls
 Controlos
 forcecockpit
@@ -245,7 +245,7 @@ Assistências à Condução
 weather
 Tempo
 undo
-Recuar
+Retroceder
 setup_overwrite
 Substituir Setup?
 setup_defaultsave
@@ -271,11 +271,11 @@ Modo Hardcore
 settings_race
 Opções
 ui_volume
-Interface Utilizador:
+Interface de Utilizador:
 track_length
-Distância Pista:
+Comprimento / Pista:
 track_altitude
-Altitude Pista:
+Altitude / Pista:
 tyres
 Pneus
 advanced_input
@@ -365,7 +365,7 @@ Empurrar Mota
 testing_exit
 Sair do Treino?
 userinterface
-Interface Utilizador
+Interface de Utilizador
 skipintro
 Saltar Intro
 bike_profile
@@ -483,7 +483,7 @@ Número de corrida:
 tearoff
 Película
 bikeselection_title
-Bike Selection
+Escolher Mota
 language
 Idioma
 enable_ff
@@ -493,7 +493,7 @@ Gesto de Vitória
 complaint
 Queixa
 sit
-Sit
+Sentar
 direct_sit
 Direto
 notes
@@ -673,7 +673,7 @@ Gesto de Raiva
 GG_bikeselect
 Change current bike and set paints
 GG_viewer
-L mouse button: rotate/rR mouse button: pan/rL+R mouse buttons: dolly in / out/rSpace: hide / show interface
+Botão esquerdo do rato: rodar/rBotão direito do rato: panorâmica/rAmbos os botões do rato: aproximar / afastar/rEspaço: ocultar / mostrar interface
 GG_world
 Access online matchmaking
 cc_lap
@@ -717,9 +717,9 @@ Host Local
 host_world
 Host World
 cc_dry
-Dry
+Seco
 cc_wet
-Wet
+Molhado
 autoclutch
 Embraiagem Automática
 autotyreschange
@@ -791,7 +791,7 @@ TT_linearity
 TT_deadzone
 Deadzone filters unwanted movements in the first part of the input./rIt is useful for analog inputs.
 uk_units
-RU
+GB
 nickname_title
 Alcunha
 reverse_ff
@@ -821,7 +821,7 @@ A poll is in progress
 CC_PollWait
 Wait before starting a new poll
 CC_PollsDisabled
-Polls are disabled
+Votações desativadas
 oil_garage
 Óleo:
 CC_MaxPingWarning
@@ -901,9 +901,9 @@ Replay Camera
 ReplayRoll
 Roll
 ReplayFovOpen
-Fov Open
+Fov Aberto
 ReplayFovClose
-Fov Close
+Fov Fechado
 ReplaySpeedInc
 Aumentar Velocidade
 ReplaySpeedDec
@@ -939,9 +939,9 @@ Proteção:
 bikeinfo_title
 Info Mota
 gain
-Gain:
+Ganho:
 Displacement_info
-Displacement:
+Deslocamento:
 gears_info
 Gears:
 engine_info
@@ -963,7 +963,7 @@ Pre-Qualify Length:
 race1_length
 Race1 Length:
 help_track
-Help:
+Ajudas:
 password_title
 Password
 server
@@ -989,17 +989,17 @@ Bike Font:
 dab
 Dab
 cc_autocamset
-Auto
+Automático
 cc_orbitcam
 Orbita
 cc_freecam
-Free
+Livre
 cc_freeroamcam
 Free-Roam
 autoriderdab
 Automatic Rider Dab
 GG_photo
-L mouse button: rotate/rR mouse button: pan/rL+R mouse buttons: dolly in / out/rSpace: hide / show interface
+Botão esquerdo do rato: rodar/rBotão direito do rato: panorâmica/rAmbos os botões do rato: aproximar / afastar /rEspaço: ocultar / mostrar interface
 GG_calibrationinfo
 Move all analog axes of all controllers to their full extent/rThen leave them in neutral position and press OK
 joystick
@@ -1029,7 +1029,7 @@ Fork Offset:
 clean_bike
 Limpar
 controller_profile
-Controller Profile:
+Perfil do Comando:
 cc_custom
 Custom
 compare_setup
@@ -1037,9 +1037,9 @@ Comparar:
 vsync
 VSync
 trackmarker
-Track Marker
+Marcador de Pista
 cc_trackmarkerset
-Track Marker Set
+Marcador de Pista Criado
 show_rider_stand
 Show Rider Stand
 trackir
@@ -1213,7 +1213,7 @@ Jump to Round:
 jump_torun
 Jump to Run:
 trick
-Manobra
+Acrobacia
 cc_qualifypractice
 Qualify Practice
 CC_lastlap
@@ -1227,11 +1227,11 @@ Jump to Contact:
 missing_bikes
 Missing Bikes
 filter_empty_servers
-Ocultar Vazios
+Ocultar Serv. Vazios
 filter_servers_missingcontent
-Hide Missing Contents
+Ocultar Conteúdo em Falta
 CC_SyncTrackData
-Dados de Pista
+Dados da Pista
 CC_SyncDynamicTrackSurfaceData
 Dynamic Track Surface Data
 CC_SyncTerrainDeformationData
@@ -1259,11 +1259,11 @@ Caching Helmet:
 CC_SyncCachingStand
 Caching Stand
 CC_SyncTrackGraphics
-Track Graphics
+Gráficos da Pista
 CC_SyncMisc
 Diversos
 CC_SyncBikeGraphics
-Bike Graphics
+Gráficos da Mota
 CC_SyncClientConnection
 Client Connection
 CC_SyncClientData
@@ -1283,7 +1283,7 @@ Copiar GUID para Área de Transferência
 pit_environment_sounds
 Sons Ambiente do Paddock
 filter_name
-Filter Name:
+Nome / Filtro:
 cc_disabled
 Desativado
 cc_full
@@ -1305,25 +1305,25 @@ Pelo Admin
 CC_banpoll
 Por Votação
 CC_banping
-Ping Too High
+Ping Demasiado Elevado
 track_screens
 Ecrãs de Pista
 externalview
-External View
+Vista Exterior
 dynamic_view
 Dinâmica
 remotebikes_volume
-Volume das Outras Motas:
+Volume / Outras Motas:
 follow_bike
 Seguir Mota
 terrain_detail
-Detalhes do Terreno:
+Detalhes / Terreno:
 distance_extview
 Distância:
 lateral_offset
 Desvio Lateral:
 brakes_volume
-Volume Travões:
+Volume / Travões:
 height
 Altura:
 cc_tyresmismatch
@@ -1391,4 +1391,4 @@ Missing Class
 class
 Classe:
 overjump_crash
-Queda de Salto Extremo
+Quedas por Salto Extremo
