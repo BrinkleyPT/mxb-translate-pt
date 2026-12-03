@@ -7,9 +7,9 @@ Sair
 Back
 Voltar
 settings
-Op√ß√µes
+OpÁıes
 gfx_tab
-Gr√°ficos
+Gr·ficos
 input_tab
 Entrada
 misc_tab
@@ -19,11 +19,11 @@ Perfis
 Bestlaps
 Melhores Voltas
 Viewreplays
-Repeti√ß√µes
+RepetiÁıes
 yes
 SIM
 no
-N√ÉO
+N√O
 cancel
 Cancelar
 track_info
@@ -33,15 +33,15 @@ Feito
 exit_confirm
 Sair?
 options_confirm
-Descartar Altera√ß√µes?
+Descartar AlteraÁıes?
 Forcefeedback
-Vibra√ß√£o
+VibraÁ„o
 volume_text
 Volume Geral:
 Lean
-Inclina√ß√£o
+InclinaÁ„o
 Throttle
-Acelera√ß√£o
+AceleraÁ„o
 Brake
 Travagem
 Join
@@ -51,15 +51,15 @@ Iniciar
 Refresh_sessions
 Atualizar
 Shiftup
-Subir Mudan√ßa
+Subir MudanÁa
 Shiftdown
-Descer Mudan√ßa
+Descer MudanÁa
 Calibration
 Calibrar
 us_units
 EUA
 metric_units
-M√©trica
+MÈtrica
 date1
 MM/DD/AAAA
 date2
@@ -75,25 +75,25 @@ Nome:
 delete
 Apagar
 view
-Vista
+Assistir
 event_info
 Info Evento
 drawdist_text
 Draw Distance:
 replay
-Repeti√ß√£o
+RepetiÁ„o
 connecting
 A ligar ...
 totrack
 Abrir Pista
 TT_TESTING
-Iniciar uma Sess√£o de Treino
+Iniciar uma Sess„o de Treino
 TT_EXIT
 Fechar MX Bikes
 results_tab
 Resultados
 cc_fullscreen
-Ecr√£ inteiro
+Ecr„ inteiro
 cc_borderless
 Sem bordas
 cc_windowed
@@ -101,7 +101,7 @@ Janela
 close
 Fechar
 cc_timeout
-Liga√ß√£o n√£o Conseguida
+LigaÁ„o n„o Conseguida
 cc_wrongpassword
 Password errada
 cc_serverfull
@@ -121,11 +121,11 @@ Exportar
 ok
 OK
 practicetext
-Dura√ß√£o Treino:
+DuraÁ„o Treino:
 qualifytext
-Dura√ß√£o Qualificativa:
+DuraÁ„o Qualificativa:
 warmuptext
-Dura√ß√£o Aquecimento:
+DuraÁ„o Aquecimento:
 racetext
 Races Length:
 sessiontext
@@ -135,9 +135,9 @@ Password:
 brakehelp
 Apoio de Travagem
 tractionhelp
-Apoio de Tra√ß√£o
+Apoio de TraÁ„o
 autoshift
-Mudan√ßas Autom√°ticas
+MudanÁas Autom·ticas
 ffstrength
 Intensidade:
 author
@@ -149,59 +149,59 @@ Realista
 temperature
 Temperatura:
 wind_direction
-Dire√ß√£o do Vento:
+DireÁ„o / Vento:
 wind_speed
-Velocidade do Vento:
+Velocidade / Vento:
 order_name
-Filename
+Nome / Ficheiro
 order_track
 Pista
 order_length
-Dura√ß√£o
+DuraÁ„o
 order_date
 Data
 chat_button
 Chat
 autochat
-Chat Autom√°tico
+Chat Autom·tico
 save
 Guardar
 general
 Geral
 drivetrain
-Transmiss√£o
+Transmiss„o
 suspensions
-Suspens√µes
+Suspensıes
 fuel
-Combust√≠vel:
+CombustÌvel:
 copyfrom
 Copiar
 aniso_text
 Anisotropic:
 Conditions
-Condi√ß√µes:
+CondiÁıes:
 location
-Localiza√ß√£o:
+LocalizaÁ„o:
 maxclient
 Max Clients:
 track
 Pista:
 onboardview
-Vis√£o Cockpit
+Vis„o Cockpit
 mouselook
 Olhar com Rato
 resolution
-Resolu√ß√£o:
+ResoluÁ„o:
 fov
-Campo de Vis√£o (FOV):
+Campo de Vis„o (FOV):
 dynamicshadows
-Sombras Din√¢micas
+Sombras Din‚micas
 reflections
 Reflexos
 shaders
 Shaders
 corneranticipation
-Anticipa√ß√£o de Curvas
+AnticipaÁ„o de Curvas
 garage
 Garagem
 speed
@@ -211,23 +211,23 @@ Guardar Como
 modify
 Modificar
 screen
-Ecr√£
+Ecr„
 Textures
 Texturas
 filtering
 Filtragem:
 lighting
-Ilumina√ß√£o
+IluminaÁ„o
 refreshrate
-Taxa de atualiza√ß√£o:
+Refresh rate:
 size_texture
-Dimens√£o:
+Dimens„o:
 RearBrake
-Trav√£o Traseiro
+Trav„o Traseiro
 heading
 Heading
 lookback
-Olhar para Tr√°s
+Olhar para Tr·s
 bpp
 Bits:
 models_detail
@@ -235,13 +235,13 @@ Detalhe / Modelos:
 controls
 Controlos
 forcecockpit
-For√ßar Cockpit
+ForÁar Cockpit
 noaids
-Sem Assist√™ncias
+Sem AssistÍncias
 simulation
-Simula√ß√£o
+SimulaÁ„o
 ridingaids
-Assist√™ncias √† Condu√ß√£o
+AssistÍncias ‡ ConduÁ„o
 weather
 Tempo
 undo
@@ -249,27 +249,27 @@ Retroceder
 setup_overwrite
 Substituir Setup?
 setup_defaultsave
-Guardar Padr√£o?
+Guardar Padr„o?
 setup_save
-Guardar Altera√ß√µes?
+Guardar AlteraÁıes?
 setup_delete
 Apagar Setup?
 continue
 Continuar
 Audio
-√Åudio
+¡udio
 detaillevels
-N√≠vel de Detalhes
+NÌvel de Detalhes
 returntopit
 Regressar ao Paddock
 quickrace
-Corrida R√°pida
+Corrida R·pida
 raceweekend
 Corrida
 hardcoretext
 Modo Hardcore
 settings_race
-Op√ß√µes
+OpÁıes
 ui_volume
 Interface de Utilizador:
 track_length
@@ -279,15 +279,15 @@ Altitude / Pista:
 tyres
 Pneus
 advanced_input
-Avan√ßadas
+AvanÁadas
 Rider
 Piloto:
 camera
 Camera:
 position
-Posi√ß√£o:
+PosiÁ„o:
 last_lap
-√öltima Volta:
+⁄ltima Volta:
 best_lap
 Melhor Volta:
 reset
@@ -295,13 +295,13 @@ Repor
 antialias
 Antialiasing:
 Screenratio
-Propor√ß√£o de ecr√£:
+ProporÁ„o:
 dryqualify
-Qualificativa Seco:
+Qual. Seco:
 dry_race
 Dry Race:
 wetsetup
-Qualificativa Molhado:
+Qual. Molhado:
 live_replay
 Direto
 laptime
@@ -329,13 +329,13 @@ Velocidade
 racetime_stand
 Tempo Corrida
 aero_volume
-Volume Aerodin√¢mico Cockpit:
+Volume Aero. Cockpit:
 rider_fb_lean
 Rider F/B Lean
 autoriderfblean
 Automatic Rider F/B Lean
 raisearm
-Levantar bra√ßo
+Levantar braÁo
 current_setup
 Atual:
 wetrace_setup
@@ -377,13 +377,13 @@ Apagar Perfil?
 track_bestlaps
 Pista
 delete_replay
-Apagar Repeti√ß√£o?
+Apagar RepetiÁ„o?
 garage_title
 Garagem
 fuel_garage
-Combust√≠vel
+CombustÌvel
 keep_resolution
-Manter Resolu√ß√£o?
+Manter ResoluÁ„o?
 exit_race
 Sair da Corrida?
 Laptime_bestlaps
@@ -399,25 +399,25 @@ C
 tyretemp_right
 D
 spring_garage
-Suspens√£o:
+Suspens„o:
 preload_garage
 Preload:
 frontsusp_garage
-Suspens√£o Frontal
+Suspens„o Frontal
 rearsusp_garage
-Suspens√£o Traseira
+Suspens„o Traseira
 fronttyre_garage
 Front:
 reartyre_garage
 Rear:
 compression_garage
-Compress√£o:
+Compress„o:
 rebound_garage
 Rebound:
 finalratio_garage
 Final Drive Ratio
 gears_garage
-Mudan√ßas
+MudanÁas
 frontspr_garage
 Front Sprocket:
 rearspr_garage
@@ -429,15 +429,15 @@ Melhores Voltas
 racesetup_title
 Setup Corrida
 hostsetup_title
-Setup Anfitri√£o
+Setup Anfitri„o
 forcecockpit_info
-For√ßar Cockpit:
+ForÁar Cockpit:
 aids_info
-Assist√™ncias:
+AssistÍncias:
 replay_overwrite
-Substituir Repeti√ß√£o?
+Substituir RepetiÁ„o?
 export_overwrite
-Substituir Exporta√ß√£o?
+Substituir ExportaÁ„o?
 deadzone
 Dead zone:
 linearity
@@ -465,7 +465,7 @@ Admin
 others_garage
 Outros
 brakes_garage
-Trav√µes
+Travıes
 geom_garage
 Geometria
 rakeangle_garage
@@ -479,9 +479,9 @@ Categoria:
 category_server
 Cat
 race_number
-N√∫mero de corrida:
+N˙mero de Corrida:
 tearoff
-Pel√≠cula
+PelÌcula
 bikeselection_title
 Escolher Mota
 language
@@ -489,7 +489,7 @@ Idioma
 enable_ff
 Ativar
 wingesture
-Gesto de Vit√≥ria
+Gesto de VitÛria
 complaint
 Queixa
 sit
@@ -517,17 +517,17 @@ Adjust settings to match/rhardware and preferences
 GG_calibration
 All peripherals must be calibrated/rbefore it's possible to assign axis/rto controls
 leanleft
-Inclinar √† Esquerda
+Inclinar ‡ Esquerda
 leanright
-Inclinar √† Direita
+Inclinar ‡ Direita
 lookleft
-Olhar √† Esquerda
+Olhar ‡ Esquerda
 lookright
-Olhar √† Direita
+Olhar ‡ Direita
 cc_banned
 Banido
 leanriderbackward
-Inclinar para Tr√°s
+Inclinar para Tr·s
 leanriderforward
 Inclinar para a Frente
 connected
@@ -543,21 +543,21 @@ Rider L/R Lean
 cc_verylow
 Very Low
 cc_low
-Low
+Baixo
 cc_medium
-Medium
+MÈdio
 cc_high
-High
+Elevado
 cc_veryhigh
 Very High
 cc_default
-Padr√£o
+Padr„o
 cc_overall
 Geral
 cc_waiting
 Em Espera
 cc_prequalify
-Pr√©-Qualificativa
+PrÈ-Qualificativa
 cc_qualify
 Qualificativa
 cc_warmup
@@ -569,7 +569,7 @@ Corrida2
 CC_wrongcategory
 Categoria Errada
 CC_racestarted
-A Corrida J√° Come√ßou
+A Corrida J· ComeÁou
 CC_pitlanefull
 Grelhas Cheias
 cc_startinggrid
@@ -577,15 +577,15 @@ Starting Grid
 cc_entries
 Participantes
 cc_analysis
-An√°lise
+An·lise
 cc_fastestlap
-Volta Mais R√°pida
+Volta Mais R·pida
 cc_practice
 Treino
 cc_classification
-Classifica√ß√£o
+ClassificaÁ„o
 cc_penalties
-Penaliza√ß√µes
+PenalizaÁıes
 offence_stand
 Offence
 penalty_stand
@@ -629,7 +629,7 @@ Ejected
 cc_disconnected
 Disconnected
 3d_grass
-3D Grass
+VegetaÁ„o 3D
 direct_lean
 Direct Lean:
 rating_server
@@ -649,7 +649,7 @@ Pre-Start
 cc_raceover
 Corrida Terminada
 cc_startsequence
-Iniciar Sequ√™ncia
+Iniciar SequÍncia
 cc_inprogress
 A Decorrer
 cc_complete
@@ -673,7 +673,7 @@ Gesto de Raiva
 GG_bikeselect
 Change current bike and set paints
 GG_viewer
-Bot√£o esquerdo do rato: rodar/rBot√£o direito do rato: panor√¢mica/rAmbos os bot√µes do rato: aproximar / afastar/rEspa√ßo: ocultar / mostrar interface
+Bot„o esquerdo do rato: rodar/rBot„o direito do rato: panor‚mica/rAmbos os botıes do rato: aproximar / afastar/rEspaÁo: ocultar / mostrar interface
 GG_world
 Access online matchmaking
 cc_lap
@@ -681,7 +681,7 @@ volta
 cc_sharedsetup
 setup partilhado
 Connection
-Liga√ß√£o
+LigaÁ„o
 shifthelp
 Shift Help
 starter
@@ -691,17 +691,17 @@ Mostrar HUD
 CC_PollEject
 Poll: Eject
 CC_PollKick
-Vota√ß√£o: Expulsar
+VotaÁ„o: Expulsar
 CC_PollStartSession
 Poll: Start
 CC_PollDisqualify
-Vota√ß√£o: Desqualificar
+VotaÁ„o: Desqualificar
 CC_Yes
 Sim
 CC_No
-N√£o
+N„o
 CC_PollResults
-Resultados da Vota√ß√£o
+Resultados da VotaÁ„o
 CC_PollApproved
 Aprovada
 CC_PollRejected
@@ -721,9 +721,9 @@ Seco
 cc_wet
 Molhado
 autoclutch
-Embraiagem Autom√°tica
+Embraiagem Autom·tica
 autotyreschange
-Altera√ß√£o Autom√°tica de Pneus
+AlteraÁ„o Autom·tica de Pneus
 limitedtyresets
 Conjunto de Pneus Limitado
 tyre_sets
@@ -737,15 +737,15 @@ Lean Rider Left
 leanriderright
 Lean Rider Right
 lowspeedback
-Empurrar Mota para Tr√°s
+Empurrar Mota para Tr·s
 lowspeedforw
 Empurrar Mota para a Frente
 votehelp
-F2: Sim / F4: N√£o
+F2: Sim / F4: N„o
 gearbox
 Gearbox
 pressure_tires
-Press√£o
+Press„o
 autoriderlrlean
 Automatic Rider L/R Lean
 help_replay
@@ -821,9 +821,9 @@ A poll is in progress
 CC_PollWait
 Wait before starting a new poll
 CC_PollsDisabled
-Vota√ß√µes desativadas
+VotaÁıes desativadas
 oil_garage
-√ìleo:
+”leo:
 CC_MaxPingWarning
 Max Ping Warning
 helmet
@@ -831,7 +831,7 @@ Capacete:
 helmet_paint
 Helmet Paint:
 save_replay
-Guardar Repeti√ß√£o
+Guardar RepetiÁ„o
 export_results
 Exportar Resultados
 setup_notes
@@ -877,27 +877,27 @@ Riding Style:
 input3_tab
 Input 3
 ReplayMoveLeft
-Move Left
+Mover / Esquerda
 ReplayMoveRight
-Move Right
+Mover / Direita
 ReplayMoveForward
-Move Forward
+Mover / Frente
 ReplayMoveBackward
-Move Backward
+Mover / Tr·s
 ReplayMoveUp
-Move Up
+Mover / Cima
 ReplayMoveDown
-Move Down
+Mover / Baixo
 ReplayRotLeft
-Rotate Left
+Rodar / Esquerda
 ReplayRotRight
-Rotate Right
+Rodar / Direita
 ReplayRotUp
-Rotate Up
+Rodar / Cima
 ReplayRotDown
-Rotate Down
+Rodar / Baixo
 camera_controls
-Replay Camera
+Camera / RepetiÁ„o
 ReplayRoll
 Roll
 ReplayFovOpen
@@ -911,23 +911,23 @@ Diminuir Velocidade
 gestures
 Gestos
 front_sag
-Front Sag:
+Comp. Frontal:
 race_sag
-Race Sag
+Compress„o / Corrida
 static_sag
-Static Sag
+Compress„o / Est·tica
 test_garage
 Teste
 info
 Info
 rear_sag
-Rear Sag:
+Comp. Traseira:
 rider_gear
 Rider Gear:
 category_title
 Categoria
 rider_name
-Rider Name:
+Nome do Piloto:
 rider_font
 Rider Font:
 boots_paint
@@ -935,25 +935,25 @@ Boots Paint:
 gloves_paint
 Gloves Paint:
 protection
-Prote√ß√£o:
+ProteÁ„o:
 bikeinfo_title
 Info Mota
 gain
 Ganho:
 Displacement_info
-Deslocamento:
+Cilindrada:
 gears_info
-Gears:
+MudanÁas:
 engine_info
 Motor:
 maxpower_info
-Pot√™ncia M√°xima:
+PotÍncia M·xima:
 weight_info
 Peso:
 select_gate
 Selecionar Grelha
 gateselection_tittle
-Sele√ß√£o de Grelha
+SeleÁ„o de Grelha
 race2_length
 Race2 Length:
 sightinglap_info
@@ -989,7 +989,7 @@ Bike Font:
 dab
 Dab
 cc_autocamset
-Autom√°tico
+Autom·tico
 cc_orbitcam
 Orbita
 cc_freecam
@@ -999,7 +999,7 @@ Free-Roam
 autoriderdab
 Automatic Rider Dab
 GG_photo
-Bot√£o esquerdo do rato: rodar/rBot√£o direito do rato: panor√¢mica/rAmbos os bot√µes do rato: aproximar / afastar /rEspa√ßo: ocultar / mostrar interface
+Bot„o esquerdo do rato: rodar/rBot„o direito do rato: panor‚mica/rAmbos os botıes do rato: aproximar / afastar /rEspaÁo: ocultar / mostrar interface
 GG_calibrationinfo
 Move all analog axes of all controllers to their full extent/rThen leave them in neutral position and press OK
 joystick
@@ -1019,11 +1019,11 @@ Lean Help
 reset_track
 Repor Pista
 disable_collisions
-Desativar Colis√µes
+Desativar Colisıes
 collisions
-Colis√µes
+Colisıes
 collisions_disabled
-Colis√µes Desativadas:
+Colisıes Desativadas:
 fork_offset
 Fork Offset:
 clean_bike
@@ -1053,7 +1053,7 @@ Sistema
 vr_reset
 Repor VR
 tip_1
-Manter bot√£o "Repor" pressionado por 3 segundos, para repor a mota na pista
+Manter bot„o "Repor" pressionado por 3 segundos, para repor a mota na pista
 tip_2
 Keep the "Track Marker" control pressed for a second to set it, tap the control to reset the bike to it
 tip_3
@@ -1073,7 +1073,7 @@ Treino Livre
 autoridersit
 Automatic Rider Sit
 lead_trainer
-Avan√ßo:
+AvanÁo:
 cc_sec
 seg
 helmet_cam
@@ -1099,13 +1099,13 @@ Min:
 max_combinedbrakes
 Max:
 cc_fuel
-Combust√≠vel:
+CombustÌvel:
 cc_battery
 Bateria:
 spectate
-Spectate
+Assistir
 cc_spectating
-spectating
+a assistir
 cc_joined
 entrou
 cc_resettracknotclear
@@ -1153,7 +1153,7 @@ Practice Max Runs:
 straight_rhythm_testing_title
 Treino Straight Rhythm
 CC_LaneCrossing
-Transposi√ß√£o de Linha
+TransposiÁ„o de Linha
 vs
 vs.
 CC_Round
@@ -1177,9 +1177,9 @@ Spectators cannot start this kind of poll
 CC_PollRaces
 Polls disabled during races
 rumble
-Vibra√ß√£o
+VibraÁ„o
 lock_view
-Lock To Bike
+Fixar ‡ Mota
 local
 Local
 TT_ridertracking
@@ -1187,11 +1187,11 @@ Links the rider lean to the view tracking ( VR, TrackIR, ... ) position/rWarning
 holeshot
 Holeshot:
 instant_replay
-Repeti√ß√£o Instant√¢nea
+RepetiÁ„o Instant‚nea
 cc_racelength_percentage
 Percentagem
 cc_racelength_time
-Dura√ß√£o
+DuraÁ„o
 cc_racelength_laps
 Voltas
 rodlength_garage
@@ -1207,7 +1207,7 @@ Qualify Practice Length:
 TT_forkoffset
 Triple Clamps Offset/rA higher value makes the bike more agile, a lower one more stable
 jump_tosession
-Saltar para Sess√£o:
+Saltar para Sess„o:
 jump_toround
 Jump to Round:
 jump_torun
@@ -1217,7 +1217,7 @@ Acrobacia
 cc_qualifypractice
 Qualify Practice
 CC_lastlap
-√öltima Volta
+⁄ltima Volta
 CC_finish
 Finish
 jump_tolap
@@ -1229,13 +1229,13 @@ Missing Bikes
 filter_empty_servers
 Ocultar Serv. Vazios
 filter_servers_missingcontent
-Ocultar Conte√∫do em Falta
+Ocultar Conte˙do em Falta
 CC_SyncTrackData
 Dados da Pista
 CC_SyncDynamicTrackSurfaceData
 Dynamic Track Surface Data
 CC_SyncTerrainDeformationData
-Dados de Deforma√ß√£o do Terreno
+Dados de DeformaÁ„o do Terreno
 CC_SyncRaceData
 Dados de Corrida
 CC_SyncInit
@@ -1259,11 +1259,11 @@ Caching Helmet:
 CC_SyncCachingStand
 Caching Stand
 CC_SyncTrackGraphics
-Gr√°ficos da Pista
+Gr·ficos da Pista
 CC_SyncMisc
 Diversos
 CC_SyncBikeGraphics
-Gr√°ficos da Mota
+Gr·ficos da Mota
 CC_SyncClientConnection
 Client Connection
 CC_SyncClientData
@@ -1277,9 +1277,9 @@ Cliente Desligado
 CC_SyncData
 Dados
 CC_SyncCommunication
-Comunica√ß√£o
+ComunicaÁ„o
 TT_guidcopy
-Copiar GUID para √Årea de Transfer√™ncia
+Copiar GUID para ¡rea de TransferÍncia
 pit_environment_sounds
 Sons Ambiente do Paddock
 filter_name
@@ -1289,9 +1289,9 @@ Desativado
 cc_full
 Cheio
 cc_fblean
-Inclina√ß√£o F/T
+InclinaÁ„o F/T
 cc_lrlean
-Inclina√ß√£o E/D
+InclinaÁ„o E/D
 cc_trackmismatch
 Track Mismatch
 flags
@@ -1303,15 +1303,15 @@ Grelhas:
 CC_banadmin
 Pelo Admin
 CC_banpoll
-Por Vota√ß√£o
+Por VotaÁ„o
 CC_banping
 Ping Demasiado Elevado
 track_screens
-Ecr√£s de Pista
+Ecr„s de Pista
 externalview
 Vista Exterior
 dynamic_view
-Din√¢mica
+Din‚mica
 remotebikes_volume
 Volume / Outras Motas:
 follow_bike
@@ -1319,11 +1319,11 @@ Seguir Mota
 terrain_detail
 Detalhes / Terreno:
 distance_extview
-Dist√¢ncia:
+Dist‚ncia:
 lateral_offset
 Desvio Lateral:
 brakes_volume
-Volume / Trav√µes:
+Volume / Travıes:
 height
 Altura:
 cc_tyresmismatch
@@ -1337,13 +1337,13 @@ error_sign
 reset_delay
 Reset Delay:
 deformation_terrain
-Deforma√ß√£o:
+DeformaÁ„o:
 cc_none
 None
 cc_fixed
 Fixo
 cc_distance
-Dist√¢ncia
+Dist‚ncia
 cc_crashspeed
 Velocidade de Queda
 ui_back
@@ -1359,7 +1359,7 @@ Cheating
 common_setup
 Common
 polls_disabled
-Vota√ß√µes Desativadas
+VotaÁıes Desativadas
 chat_disabled
 Chat Desativado
 CC_limitedtyresets
