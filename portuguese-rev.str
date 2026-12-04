@@ -1,0 +1,1394 @@
+Testing
+Treino
+Single_race
+Corrida
+Exit
+Sair
+Back
+Voltar
+settings
+Opções
+gfx_tab
+Gráficos
+input_tab
+Entrada
+misc_tab
+Diversos
+profiles
+Perfis
+Bestlaps
+Melhores Voltas
+Viewreplays
+Repetições
+yes
+SIM
+no
+NÃO
+cancel
+Cancelar
+track_info
+Info Pista
+Done
+Feito
+exit_confirm
+Sair?
+options_confirm
+Descartar Alterações?
+Forcefeedback
+Vibração
+volume_text
+Volume Geral:
+Lean
+Inclinação
+Throttle
+Aceleração
+Brake
+Travagem
+Join
+Entrar
+Start
+Iniciar
+Refresh_sessions
+Atualizar
+Shiftup
+Subir Mudança
+Shiftdown
+Descer Mudança
+Calibration
+Calibrar
+us_units
+EUA
+metric_units
+Métrica
+date1
+MM/DD/AAAA
+date2
+DD/MM/AAAA
+Units
+Unidades
+dateformat
+Formato de Data
+laps
+Voltas
+name
+Nome:
+delete
+Apagar
+view
+Assistir
+event_info
+Info Evento
+drawdist_text
+Draw Distance:
+replay
+Repetição
+connecting
+A ligar ...
+totrack
+Abrir Pista
+TT_TESTING
+Iniciar uma Sessão de Treino
+TT_EXIT
+Fechar MX Bikes
+results_tab
+Resultados
+cc_fullscreen
+Ecrã inteiro
+cc_borderless
+Sem bordas
+cc_windowed
+Janela
+close
+Fechar
+cc_timeout
+Ligação não Conseguida
+cc_wrongpassword
+Password errada
+cc_serverfull
+Servidor Cheio
+sightinglap
+Volta de Reconhecimento
+new
+Novo
+chat
+Chat
+changeview
+Mudar Vista
+clutch
+Embraiagem
+Export
+Exportar
+ok
+OK
+practicetext
+Duração Treino:
+qualifytext
+Duração Qualificativa:
+warmuptext
+Duração Aquecimento:
+racetext
+Races Length:
+sessiontext
+Nome:
+passwordtext
+Password:
+brakehelp
+Apoio de Travagem
+tractionhelp
+Apoio de Tração
+autoshift
+Mudanças Automáticas
+ffstrength
+Intensidade:
+author
+Autor:
+realisticweather
+Tempo Realista:
+realistic_weather
+Realista
+temperature
+Temperatura:
+wind_direction
+Direção / Vento:
+wind_speed
+Velocidade / Vento:
+order_name
+Nome / Ficheiro
+order_track
+Pista
+order_length
+Duração
+order_date
+Data
+chat_button
+Chat
+autochat
+Chat Automático
+save
+Guardar
+general
+Geral
+drivetrain
+Transmissão
+suspensions
+Suspensões
+fuel
+Combustível:
+copyfrom
+Copiar
+aniso_text
+Anisotropic:
+Conditions
+Condições:
+location
+Localização:
+maxclient
+Max Clients:
+track
+Pista:
+onboardview
+Visão Cockpit
+mouselook
+Olhar com Rato
+resolution
+Resolução:
+fov
+Campo de Visão (FOV):
+dynamicshadows
+Sombras Dinâmicas
+reflections
+Reflexos
+shaders
+Shaders
+corneranticipation
+Anticipação de Curvas
+garage
+Garagem
+speed
+Velocidade:
+saveas
+Guardar Como
+modify
+Modificar
+screen
+Ecrã
+Textures
+Texturas
+filtering
+Filtragem:
+lighting
+Iluminação
+refreshrate
+Refresh rate:
+size_texture
+Dimensão:
+RearBrake
+Travão Traseiro
+heading
+Heading
+lookback
+Olhar para Trás
+bpp
+Bits:
+models_detail
+Detalhe / Modelos:
+controls
+Controlos
+forcecockpit
+Forçar Cockpit
+noaids
+Sem Assistências
+simulation
+Simulação
+ridingaids
+Assistências à Condução
+weather
+Tempo
+undo
+Retroceder
+setup_overwrite
+Substituir Setup?
+setup_defaultsave
+Guardar Padrão?
+setup_save
+Guardar Alterações?
+setup_delete
+Apagar Setup?
+continue
+Continuar
+Audio
+Áudio
+detaillevels
+Nível de Detalhes
+returntopit
+Voltar ao Paddock
+quickrace
+Corrida Rápida
+raceweekend
+Corrida
+hardcoretext
+Modo Hardcore
+settings_race
+Opções
+ui_volume
+Interface de Utilizador:
+track_length
+Comprimento / Pista:
+track_altitude
+Altitude / Pista:
+tyres
+Pneus
+advanced_input
+Avançadas
+Rider
+Piloto:
+camera
+Camera:
+position
+Posição:
+last_lap
+Última Volta:
+best_lap
+Melhor Volta:
+reset
+Repor
+antialias
+Antialiasing:
+Screenratio
+Proporção:
+dryqualify
+Qual. Seco:
+dry_race
+Dry Race:
+wetsetup
+Qual. Molhado:
+live_replay
+Direto
+laptime
+Tempo Volta
+split1
+T1
+split2
+T2
+split3
+T3
+speedlap
+Velocidade
+name_stand
+Nome
+bike_stand
+Mota
+time_stand
+Tempo
+lap_stand
+Volta
+gap_stand
+Parcial
+speed_stand
+Velocidade
+racetime_stand
+Tempo Corrida
+aero_volume
+Volume Aero. Cockpit:
+rider_fb_lean
+Rider F/B Lean
+autoriderfblean
+Automatic Rider F/B Lean
+raisearm
+Levantar braço
+current_setup
+Atual:
+wetrace_setup
+Corrida com Chuva:
+name_server
+Nome
+d_server
+D
+p_Server
+P
+track_server
+Pista
+length_server
+Length
+h_server
+H
+status_server
+Estado
+ping_server
+Ping
+world
+World
+competitors
+Comp
+lowspeed
+Empurrar Mota
+testing_exit
+Sair do Treino?
+userinterface
+Interface de Utilizador
+skipintro
+Saltar Intro
+bike_profile
+Mota:
+paint_profile
+Bike Paint:
+delete_profile
+Apagar Perfil?
+track_bestlaps
+Pista
+delete_replay
+Apagar Repetição?
+garage_title
+Garagem
+fuel_garage
+Combustível
+keep_resolution
+Manter Resolução?
+exit_race
+Sair da Corrida?
+Laptime_bestlaps
+Tempo volta
+date_bestlaps
+Data
+bike_bestlaps
+Mota
+tyretemp_left
+E
+tyretemp_middle
+C
+tyretemp_right
+D
+spring_garage
+Suspensão:
+preload_garage
+Preload:
+frontsusp_garage
+Suspensão Frontal
+rearsusp_garage
+Suspensão Traseira
+fronttyre_garage
+Front:
+reartyre_garage
+Rear:
+compression_garage
+Compressão:
+rebound_garage
+Rebound:
+finalratio_garage
+Final Drive Ratio
+gears_garage
+Mudanças
+frontspr_garage
+Front Sprocket:
+rearspr_garage
+Rear Sprocket:
+testingsetup_title
+Setup Treino
+bestlaps_title
+Melhores Voltas
+racesetup_title
+Setup Corrida
+hostsetup_title
+Setup Anfitrião
+forcecockpit_info
+Forçar Cockpit:
+aids_info
+Assistências:
+replay_overwrite
+Substituir Repetição?
+export_overwrite
+Substituir Exportação?
+deadzone
+Dead zone:
+linearity
+Linearity:
+smooth
+Suave
+serverbrowser_title
+Server Browser
+continue_ontrack
+Continuar
+tilt
+Tilt:
+w_server
+W
+smooth_press
+Press:
+smooth_release
+Release:
+date3
+AAAA/MM/DD
+pitch
+Pitch:
+admin
+Admin
+others_garage
+Outros
+brakes_garage
+Travões
+geom_garage
+Geometria
+rakeangle_garage
+Rake Angle:
+swingarm_garage
+Swingarm Length:
+bike_selection
+Mota
+category
+Categoria:
+category_server
+Cat
+race_number
+Número de Corrida:
+tearoff
+Película
+bikeselection_title
+Escolher Mota
+language
+Idioma
+enable_ff
+Ativar
+wingesture
+Gesto de Vitória
+complaint
+Queixa
+sit
+Sentar
+direct_sit
+Direto
+notes
+Notas
+freelook
+Free Look
+freetrack
+FreeTrack
+disable_chat
+Desativar Chat
+bandwidth
+Bandwidth:
+profile
+Perfil
+share_setup
+Partilhar Setup
+GG_Profiles
+Choose language and edit/rdefault profile to set name
+GG_Settings
+Adjust settings to match/rhardware and preferences
+GG_calibration
+All peripherals must be calibrated/rbefore it's possible to assign axis/rto controls
+leanleft
+Inclinar à Esquerda
+leanright
+Inclinar à Direita
+lookleft
+Olhar à Esquerda
+lookright
+Olhar à Direita
+cc_banned
+Banido
+leanriderbackward
+Inclinar para Trás
+leanriderforward
+Inclinar para a Frente
+connected
+Connected...
+syncing
+Syncing...
+eject
+Eject
+input2_tab
+Input 2
+rider_lr_lean
+Rider L/R Lean
+cc_verylow
+Very Low
+cc_low
+Baixo
+cc_medium
+Médio
+cc_high
+Elevado
+cc_veryhigh
+Very High
+cc_default
+Padrão
+cc_overall
+Geral
+cc_waiting
+Em Espera
+cc_prequalify
+Pré-Qualificativa
+cc_qualify
+Qualificativa
+cc_warmup
+Aquecimento
+cc_race1
+Corrida1
+cc_race2
+Corrida2
+CC_wrongcategory
+Categoria Errada
+CC_racestarted
+A Corrida Já Começou
+CC_pitlanefull
+Grelhas Cheias
+cc_startinggrid
+Starting Grid
+cc_entries
+Participantes
+cc_analysis
+Análise
+cc_fastestlap
+Volta Mais Rápida
+cc_practice
+Treino
+cc_classification
+Classificação
+cc_penalties
+Penalizações
+offence_stand
+Offence
+penalty_stand
+Penalty
+laps_stand
+Voltas
+cc_clear
+Limpo
+cc_cloudy
+Nublado
+cc_Rainy
+Chuvoso
+cc_north
+Norte
+cc_northeast
+Northeast
+cc_east
+East
+cc_southeast
+Southeast
+cc_south
+Sul
+cc_southwest
+Southwest
+cc_west
+West
+cc_northwest
+Northwest
+cc_minute
+min
+cc_airtemp
+Air Temp
+rating_class
+Rating Class:
+cc_wrongrating
+Wrong Rating
+cc_connected
+connected
+cc_ejected
+Ejected
+cc_disconnected
+Disconnected
+3d_grass
+Vegetação 3D
+direct_lean
+Direct Lean:
+rating_server
+R
+cc_laps
+voltas
+cc_unabletoidentifyuser
+Unable to Identify User
+cc_bilinear
+Bilinear
+cc_trilinear
+Trilinear
+CC_SightingLap
+Volta de Reconhecimento
+cc_prestart
+Pre-Start
+cc_raceover
+Corrida Terminada
+cc_startsequence
+Iniciar Sequência
+cc_inprogress
+A Decorrer
+cc_complete
+Complete
+cc_cutting
+Cutting
+cc_jumpstart
+Jump Start
+cc_retired
+Abandonou
+cc_serverdisco
+Queda de Servidor
+cc_disqualified
+Desqualificado
+cc_director
+Director
+cc_timepenalty
+Time Penalty
+angrygesture
+Gesto de Raiva
+GG_bikeselect
+Change current bike and set paints
+GG_viewer
+Botão esquerdo do rato: rodar/rBotão direito do rato: panorâmica/rAmbos os botões do rato: aproximar / afastar/rEspaço: ocultar / mostrar interface
+GG_world
+Access online matchmaking
+cc_lap
+volta
+cc_sharedsetup
+setup partilhado
+Connection
+Ligação
+shifthelp
+Shift Help
+starter
+Starter
+show_hud
+Mostrar HUD
+CC_PollEject
+Poll: Eject
+CC_PollKick
+Votação: Expulsar
+CC_PollStartSession
+Poll: Start
+CC_PollDisqualify
+Votação: Desqualificar
+CC_Yes
+Sim
+CC_No
+Não
+CC_PollResults
+Resultados da Votação
+CC_PollApproved
+Aprovada
+CC_PollRejected
+Rejeitada
+hide_names
+Ocultar Nomes
+track_settings
+Pista
+max_ping
+Max Ping:
+host_local
+Host Local
+host_world
+Host World
+cc_dry
+Seco
+cc_wet
+Molhado
+autoclutch
+Embraiagem Automática
+autotyreschange
+Alteração Automática de Pneus
+limitedtyresets
+Conjunto de Pneus Limitado
+tyre_sets
+Conjunto de Pneus:
+mapping_garage
+Mapping:
+engine_garage
+Motor
+leanriderleft
+Lean Rider Left
+leanriderright
+Lean Rider Right
+lowspeedback
+Empurrar Mota para Trás
+lowspeedforw
+Empurrar Mota para a Frente
+votehelp
+F2: Sim / F4: Não
+gearbox
+Gearbox
+pressure_tires
+Pressão
+autoriderlrlean
+Automatic Rider L/R Lean
+help_replay
+?
+GG_replayhelp
+Space: hide / show interface/rTab: hide / show the classification/rCtrl + Tab: hide / show the telemetry/rNumpad /: hide / show names/rRoll + Rotate Left, Right: roll Orbit / Free camera/rDouble Roll: reset Orbit / Free camera roll/rDecimal: cycle between Free camera modes/rNumpad 5: play/rNumpad 0: pause/rNumpad 7: rewind to the start/rNumpad 1: fast forward to the end/rNumpad 9: rewind/rNumpad 3: fast forward/rNumpad 4: rewind one frame/rNumpad 6: advance one frame/rNumpad 8: rewind slow-motion/rNumpad 2: slow-motion/rRight Alt + Subtract: previous camera/rRight Alt + Add: next camera/rRight Alt + Numpad 1 to Numpad 0: directly select camera from 1 to 10/rRight Shift + Subtract: previous rider on track/rRight Shift + Add: next rider on track/rRight Shift + Numpad 1 to Numpad 0: directly select rider from 1 to 10/r1 to 4 to switch camera / rider range to 11 - 50/r0 to go back to 1 - 10
+viewer
+Viewer
+GG_lean
+Click on this column to assign the controls
+TT_cutstart
+Set / remove Cut Start
+TT_cutend
+Set / remove Cut End
+TT_live
+Live feed
+TT_rewindstart
+Rewind to the start
+TT_ffend
+Fast forward to the end
+TT_rewind
+Rewind. Every successive press increases rewind rate
+TT_rewindslow
+Slow-motion rewind. Every successive press decreases rewind rate
+TT_rewindframe
+Rewind one frame
+TT_playpause
+Play / pause
+TT_advanceframe
+Advance one frame
+TT_slowmotion
+Slow-motion. Every successive press decreases advance rate
+TT_fastforward
+Fast forward. Every successive press increases advance rate
+TT_savereplay
+Save replay. The range can be limited using the "Cut Start" and "Cut End" buttons
+TT_browser
+D = servidor dedicado/rP = protegido por password/rComp = competitors/rCat = category/rH = hardcore mode. A: no aids; C: force cockpit; T: limited tyre sets; +: all/rW = weather. None: realistic; S: sunny; C: cloudy; R: rainy/rR = rating
+TT_smooth
+Smooths out the input adding a delay./rIt is useful for digital inputs and for gamepads
+TT_linearity
+100 means linear, direct, control./rMoving this slider toward non-linear gives more precision in the first part of the input, at the expense of the second part./rIt is useful for digital inputs and gamepads
+TT_deadzone
+Deadzone filters unwanted movements in the first part of the input./rIt is useful for analog inputs.
+uk_units
+GB
+nickname_title
+Alcunha
+reverse_ff
+Reverse
+guid
+GUID:
+trainer
+Trainer
+enable_trainer
+Ativar
+add_trainer
+Adicionar
+save_trainer
+Guardar
+remove_trainer
+Remover
+face_tracking
+Face Tracking
+cc_notwhitelisted
+Not Whitelisted
+trainer_overwrite
+Substituir Trainer?
+cc_blacklisted
+Blacklisted
+CC_PollInProgress
+A poll is in progress
+CC_PollWait
+Wait before starting a new poll
+CC_PollsDisabled
+Votações desativadas
+oil_garage
+Óleo:
+CC_MaxPingWarning
+Max Ping Warning
+helmet
+Capacete:
+helmet_paint
+Helmet Paint:
+save_replay
+Guardar Repetição
+export_results
+Exportar Resultados
+setup_notes
+Setup Notes
+save_setup
+Guardar Setup
+shared_setups
+Partilhados
+export_setup
+Exportar Setup
+setup_shared
+Setup
+sender
+Remetente
+shared_setups_title
+Shared Setups
+copy_from
+Copiar de
+track_copyfrom
+Pista
+setup_copyfrom
+Setup
+preload_gearbox
+Preload
+shiftuppreload
+Shift Up Preload
+shiftdownpreload
+Shift Down Preload
+trainer_save
+Guardar Trainer
+trainer_add
+Adicionar Trainer
+front_leverage
+Front Leverage:
+front_disc
+Disco Frontal:
+rear_mastercylinder
+Rear Master Cylinder:
+rear_disc
+Rear Disc:
+riding_style
+Riding Style:
+input3_tab
+Input 3
+ReplayMoveLeft
+Mover / Esquerda
+ReplayMoveRight
+Mover / Direita
+ReplayMoveForward
+Mover / Frente
+ReplayMoveBackward
+Mover / Trás
+ReplayMoveUp
+Mover / Cima
+ReplayMoveDown
+Mover / Baixo
+ReplayRotLeft
+Rodar / Esquerda
+ReplayRotRight
+Rodar / Direita
+ReplayRotUp
+Rodar / Cima
+ReplayRotDown
+Rodar / Baixo
+camera_controls
+Camera / Repetição
+ReplayRoll
+Roll
+ReplayFovOpen
+Fov Aberto
+ReplayFovClose
+Fov Fechado
+ReplaySpeedInc
+Aumentar Velocidade
+ReplaySpeedDec
+Diminuir Velocidade
+gestures
+Gestos
+front_sag
+Comp. Frontal:
+race_sag
+Compressão / Corrida
+static_sag
+Compressão / Estática
+test_garage
+Teste
+info
+Info
+rear_sag
+Comp. Traseira:
+rider_gear
+Rider Gear:
+category_title
+Categoria
+rider_name
+Nome do Piloto:
+rider_font
+Rider Font:
+boots_paint
+Boots Paint:
+gloves_paint
+Gloves Paint:
+protection
+Proteção:
+bikeinfo_title
+Info Mota
+gain
+Ganho:
+Displacement_info
+Cilindrada:
+gears_info
+Mudanças:
+engine_info
+Motor:
+maxpower_info
+Potência Máxima:
+weight_info
+Peso:
+select_gate
+Selecionar Grelha
+gateselection_tittle
+Seleção de Grelha
+race2_length
+Race2 Length:
+sightinglap_info
+Volta de Reconhecimento:
+prequalify_length
+Pre-Qualify Length:
+race1_length
+Race1 Length:
+help_track
+Ajudas:
+password_title
+Password
+server
+Servidor:
+laps_race
+Voltas
+looktoapex
+Look To Apex
+leanheading
+Lean Heading
+photo
+Foto
+ideal_lap_time
+Ideal Lap Time:
+cc_ideallaptime
+Ideal Lap Time
+ideal_time
+Ideal Time
+best_time
+Melhor Tempo
+bike_font
+Bike Font:
+dab
+Dab
+cc_autocamset
+Automático
+cc_orbitcam
+Orbita
+cc_freecam
+Livre
+cc_freeroamcam
+Free-Roam
+autoriderdab
+Automatic Rider Dab
+GG_photo
+Botão esquerdo do rato: rodar/rBotão direito do rato: panorâmica/rAmbos os botões do rato: aproximar / afastar /rEspaço: ocultar / mostrar interface
+GG_calibrationinfo
+Move all analog axes of all controllers to their full extent/rThen leave them in neutral position and press OK
+joystick
+Joystick
+axle_calibration
+Eixos
+controller_calibration
+Comando:
+value_calibration
+Valor
+min_calibration
+Min
+max_calibration
+Max
+lean_help
+Lean Help
+reset_track
+Repor Pista
+disable_collisions
+Desativar Colisões
+collisions
+Colisões
+collisions_disabled
+Colisões Desativadas:
+fork_offset
+Fork Offset:
+clean_bike
+Limpar
+controller_profile
+Perfil do Comando:
+cc_custom
+Custom
+compare_setup
+Comparar:
+vsync
+VSync
+trackmarker
+Marcador de Pista
+cc_trackmarkerset
+Marcador de Pista Criado
+show_rider_stand
+Show Rider Stand
+trackir
+TrackIR
+info_server
+Info
+server_info
+Info Servidor
+system
+Sistema
+vr_reset
+Repor VR
+tip_1
+Manter botão "Repor" pressionado por 3 segundos, para repor a mota na pista
+tip_2
+Keep the "Track Marker" control pressed for a second to set it, tap the control to reset the bike to it
+tip_3
+The keys from 1 to 0 are bound to the autochat messages
+tip_4
+The F5 key shows / hides the chat history on track
+tip_5
+Shift + C cycles between the onboard view position adjustments. Use the up and down arrow keys to move the view; left and right keys pressed together to reset it
+boots
+Botas:
+goggles_paint
+Goggles Paint:
+open_practice
+Treino Livre
+open_practice_title
+Treino Livre
+autoridersit
+Automatic Rider Sit
+lead_trainer
+Avanço:
+cc_sec
+seg
+helmet_cam
+Cam. Capacete:
+combined_brakes
+Travagem Combinada
+rider_tracking
+Rider Lean Tracking:
+slowcompression_garage
+Low Speed Compression:
+fastcompression_garage
+High Speed Compression:
+cc_click
+click
+cc_clicks
+clicks
+cc_turn
+volta
+cc_turns
+voltas
+min_combinedbrakes
+Min:
+max_combinedbrakes
+Max:
+cc_fuel
+Combustível:
+cc_battery
+Bateria:
+spectate
+Assistir
+cc_spectating
+a assistir
+cc_joined
+entrou
+cc_resettracknotclear
+Track Not Clear
+cc_resetbikenotstopped
+Mota em Movimento
+straight_rhythm_title
+Straight Rhythm
+cc_bikemismatch
+Bike Mismatch
+cc_missingbike
+Missing Bike
+data_mismatch
+Data Mismatch
+GG_reset
+Keep the "Reset" control pressed for/r3 seconds to reset the bike to track
+CC_RunOver
+Run Over
+run_time
+Run Time
+ideal_run_time
+Ideal Run Time:
+TT_forkbump
+Affects how quickly the fork compresses. More clicks = softer (quicker)
+TT_forkrebound
+Affects how quickly the fork extends. More clicks = softer (quicker)
+TT_preload
+Increase preload to stiffen the suspension and reduce sag
+TT_shockbump
+Affects how quickly the suspension compresses. More clicks = softer (quicker)
+TT_shockrebound
+Affects how quickly the suspension extends. More clicks = softer (quicker)
+TT_shockfastbump
+Affects how quickly the suspension compresses on hard landings. More turns = softer (quicker)
+TT_forkoil
+Decreasing the fork oil measurement increases the spring stiffness in the last part of fork travel
+missing_track
+Missing Track
+CC_runs
+Runs
+CC_races
+Corridas
+practice_max_runs
+Practice Max Runs:
+straight_rhythm_testing_title
+Treino Straight Rhythm
+CC_LaneCrossing
+Transposição de Linha
+vs
+vs.
+CC_Round
+Round
+CC_QuarterFinals
+Quartos de final
+CC_SemiFinals
+Semi-finais
+CC_Final
+Final
+CC_Run
+Run
+run_stand
+Run
+straight_rhythm
+Straight Rhythm
+CC_ResetTrack
+Repor Pista
+CC_PollSpectators
+Spectators cannot start this kind of poll
+CC_PollRaces
+Polls disabled during races
+rumble
+Vibração
+lock_view
+Fixar à Mota
+local
+Local
+TT_ridertracking
+Links the rider lean to the view tracking ( VR, TrackIR, ... ) position/rWarning! It disables manual control of rider lean
+holeshot
+Holeshot:
+instant_replay
+Repetição Instantânea
+cc_racelength_percentage
+Percentagem
+cc_racelength_time
+Duração
+cc_racelength_laps
+Voltas
+rodlength_garage
+Rod Length:
+fork_height
+Fork Height:
+protection_paint
+Protection Paint:
+qualify_practice
+Qualify Practice
+qualifypractice_length
+Qualify Practice Length:
+TT_forkoffset
+Triple Clamps Offset/rA higher value makes the bike more agile, a lower one more stable
+jump_tosession
+Saltar para Sessão:
+jump_toround
+Jump to Round:
+jump_torun
+Jump to Run:
+trick
+Acrobacia
+cc_qualifypractice
+Qualify Practice
+CC_lastlap
+Última Volta
+CC_finish
+Finish
+jump_tolap
+Saltar para a Volta:
+jump_tocontact
+Jump to Contact:
+missing_bikes
+Missing Bikes
+filter_empty_servers
+Ocultar Serv. Vazios
+filter_servers_missingcontent
+Ocultar Conteúdo em Falta
+CC_SyncTrackData
+Dados da Pista
+CC_SyncDynamicTrackSurfaceData
+Dynamic Track Surface Data
+CC_SyncTerrainDeformationData
+Dados de Deformação do Terreno
+CC_SyncRaceData
+Dados de Corrida
+CC_SyncInit
+Init
+CC_SyncBikeData
+Bike Data
+CC_SyncTyreData
+Tyre Data
+CC_SyncCachingBike
+Caching Bike:
+CC_SyncCachingTempBike
+Caching Temporary Bike:
+CC_SyncCachingRider
+Caching Rider:
+CC_SyncCachingAnimation
+Caching Riding Style:
+CC_SyncCachingBoots
+Caching Boots:
+CC_SyncCachingHelmet
+Caching Helmet:
+CC_SyncCachingStand
+Caching Stand
+CC_SyncTrackGraphics
+Gráficos da Pista
+CC_SyncMisc
+Diversos
+CC_SyncBikeGraphics
+Gráficos da Mota
+CC_SyncClientConnection
+Client Connection
+CC_SyncClientData
+Dados de Cliente
+CC_SyncClientSpectatorJoin
+Client Spectator Join
+CC_SyncClientEjected
+Client Ejected
+CC_SyncClientDisconnected
+Cliente Desligado
+CC_SyncData
+Dados
+CC_SyncCommunication
+Comunicação
+TT_guidcopy
+Copiar GUID para Área de Transferência
+pit_environment_sounds
+Sons Ambiente do Paddock
+filter_name
+Nome / Filtro:
+cc_disabled
+Desativado
+cc_full
+Cheio
+cc_fblean
+Inclinação F/T
+cc_lrlean
+Inclinação E/D
+cc_trackmismatch
+Track Mismatch
+flags
+Bandeiras:
+cc_both
+Ambas
+pits
+Grelhas:
+CC_banadmin
+Pelo Admin
+CC_banpoll
+Por Votação
+CC_banping
+Ping Demasiado Elevado
+track_screens
+Ecrãs de Pista
+externalview
+Vista Exterior
+dynamic_view
+Dinâmica
+remotebikes_volume
+Volume / Outras Motas:
+follow_bike
+Seguir Mota
+terrain_detail
+Detalhes / Terreno:
+distance_extview
+Distância:
+lateral_offset
+Desvio Lateral:
+brakes_volume
+Volume / Travões:
+height
+Altura:
+cc_tyresmismatch
+Tyres Mismatch
+cc_ridermismatch
+Rider Mismatch
+corrupted_paints
+Corrupted Paints
+error_sign
+!
+reset_delay
+Reset Delay:
+deformation_terrain
+Deformação:
+cc_none
+None
+cc_fixed
+Fixo
+cc_distance
+Distância
+cc_crashspeed
+Velocidade de Queda
+ui_back
+UI Recuar
+ui_hide
+UI Mostrar / Ocultar
+ui_enter
+UI Enter
+kick
+Expulsar
+CC_bancheat
+Cheating
+common_setup
+Common
+polls_disabled
+Votações Desativadas
+chat_disabled
+Chat Desativado
+CC_limitedtyresets
+Limited
+CC_freetyresets
+Free
+error
+Erro
+cc_tracknotallowed
+Track Not Allowed
+cc_dropped
+Dropped
+cc_cancelled
+Cancelado
+tyres_selection
+Pneus:
+CC_SyncCachingBikePhysics
+Caching Bike Physics:
+CC_SyncCachingClassPhysics
+Caching Class Physics:
+CC_SyncCachingTyres
+Caching Tyres:
+cc_missingtyres
+Missing Tyres
+cc_classmismatch
+Class Mismatch
+cc_missingclass
+Missing Class
+class
+Classe:
+overjump_crash
+Quedas por Salto Extremo
